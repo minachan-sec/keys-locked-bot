@@ -3,9 +3,9 @@
 import os
 
 ENTRY = (
-    "We're sorry, but you grabbed your phone, your umbrella and the "
-    "grocery list this morning, so we locked ourselves in assuming "
-    "we had finally been promoted to house-sitters."
+    "Sorry, but you grabbed your phone, umbrella and grocery list, "
+    "so we locked ourselves in assuming we'd been promoted to "
+    "house-sitters."
 )
 
 
